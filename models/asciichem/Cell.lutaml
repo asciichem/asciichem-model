@@ -1,0 +1,13 @@
+class Cell {
+  definition {
+    The electrochemical cell (grammar v0.12.0): two half-cells joined
+    by the salt bridge `||`, each an ordered species list joined by
+    the phase boundary `|` (`Zn(s) | Zn^2+(aq) || Cu^2+(aq) | Cu(s)`).
+  }
+  +left: Molecule[1..*] {
+    definition { Left half-cell species in author order. }
+  }
+  +right: Molecule[1..*] {
+    definition { Right half-cell species in author order. }
+  }
+}
