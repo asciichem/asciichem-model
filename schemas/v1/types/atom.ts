@@ -13,4 +13,5 @@ export interface Atom {
   readonly aromatic?: boolean;
   readonly hydrogens?: number;
   readonly chirality?: "TH1" | "TH2";
+  readonly atomMap?: string;
 }
