@@ -59,4 +59,11 @@ class Atom {
       Absent means "per valence rules" — never invented.
     }
   }
+  +atomMap: String {
+    definition {
+      Reaction atom-map number from a SMILES bracket atom ([C:1]
+      carries "1"); the canonical AsciiChem text is @map(1).
+      Absent means no atom map.
+    }
+  }
 }
