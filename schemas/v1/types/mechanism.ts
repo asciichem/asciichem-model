@@ -7,6 +7,8 @@ export interface Mechanism {
     flows?: {
     source: string;
     target: string;
+    sourceAtomMap?: string;
+    targetAtomMap?: string;
   }[];
   }[];
   readonly spectators?: Molecule[];
