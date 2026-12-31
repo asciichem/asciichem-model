@@ -4,8 +4,10 @@ export type Node =
   | Atom
   | Bond
   | Calculation
+  | Cell
   | Crystal
   | ElectronConfiguration
+  | Electron
   | EmbeddedMath
   | Formula
   | Group
