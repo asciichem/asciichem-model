@@ -15,6 +15,9 @@ export type Node =
   | Mechanism
   | Molecule
   | Name
+  | NucleicAcid
+  | Peptide
+  | Polymer
   | Provenance
   | ReactionCascade
   | Reaction

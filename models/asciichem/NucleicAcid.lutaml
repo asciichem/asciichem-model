@@ -1,0 +1,33 @@
+class NucleicAcid {
+  definition {
+    A nucleic-acid sequence (grammar v0.14.0).
+  }
+  +name: String {
+    definition { Optional nucleic-acid name. }
+  }
+  +kind: String {
+    definition { DNA or RNA alphabet. }
+  }
+  +direction: String {
+    definition { Sequence direction: 5->3 (default) or 3->5. }
+  }
+  +N: String {
+    definition { Optional 5-prime terminal cap. }
+  }
+  +C: String {
+    definition { Optional 3-prime terminal cap. }
+  }
+  +bases: NucleicBase[1..*] {
+    definition { Bases in sequence order. }
+  }
+
+  class NucleicBase {
+    definition { One nucleobase. }
+    +code: String {
+      definition { One-letter base code. }
+    }
+    +modification: String {
+      definition { Optional modified-nucleoside modifier. }
+    }
+  }
+}
