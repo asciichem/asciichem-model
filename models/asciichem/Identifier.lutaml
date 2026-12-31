@@ -53,4 +53,10 @@ enum IdentifierConvention {
   chebi {
     definition { ChEBI ontology identifier. }
   }
+  chembl {
+    definition { ChEMBL molecule identifier (CHEMBLnnn). }
+  }
+  wikidata-qid {
+    definition { Wikidata entity identifier (Qnnn). }
+  }
 }
