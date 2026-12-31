@@ -26,10 +26,16 @@ class Mechanism {
   class MechanismFlow {
     definition { One electron-flow marker: arrow source to target. }
     +source: String {
-      definition { A bond or species the arrow starts at, verbatim. }
+      definition { A bond or species the arrow starts at, verbatim, or `:N` for an atom-map reference. }
     }
     +target: String {
-      definition { What the arrow points to, verbatim. }
+      definition { What the arrow points to, verbatim, or `:N` for an atom-map reference. }
+    }
+    +sourceAtomMap: String {
+      definition { The source atom-map number when the source endpoint is `:N`. }
+    }
+    +targetAtomMap: String {
+      definition { The target atom-map number when the target endpoint is `:N`. }
     }
   }
 }
