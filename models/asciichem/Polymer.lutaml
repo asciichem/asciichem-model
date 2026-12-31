@@ -1,0 +1,52 @@
+class Polymer {
+  definition {
+    A polymer: one or more repeat-unit blocks (grammar v0.14.0).
+  }
+  +name: String {
+    definition { Optional polymer name (the bracketed label). }
+  }
+  +params: PolymerParams {
+    definition { Degree of polymerization and optional metadata. }
+  }
+  +blocks: PolymerBlock[1..*] {
+    definition { Repeat-unit blocks in order. }
+  }
+
+  class PolymerParams {
+    definition { Polymerization parameters: n, end groups, tacticity, and copolymer metadata. }
+    +n: String {
+      definition { Degree of polymerization (digits or "unknown"). }
+    }
+    +head: String {
+      definition { Head end group. }
+    }
+    +tail: String {
+      definition { Tail end group. }
+    }
+    +dispersity: String {
+      definition { Dispersity metadata. }
+    }
+    +tacticity: String {
+      definition { Tacticity metadata (isotactic, syndiotactic, atactic). }
+    }
+    +type: String {
+      definition { Copolymer connectivity class (alternating, statistical, graft). }
+    }
+    +ratio: String {
+      definition { Block ratio metadata. }
+    }
+  }
+
+  class PolymerBlock {
+    definition { One repeat-unit block of a polymer. }
+    +name: String {
+      definition { Optional block name. }
+    }
+    +count: String {
+      definition { Block degree of polymerization (digits or "unknown"). }
+    }
+    +nodes: Node[1..*] {
+      definition { The repeat-unit fragment nodes. }
+    }
+  }
+}

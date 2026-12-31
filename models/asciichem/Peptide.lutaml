@@ -1,0 +1,30 @@
+class Peptide {
+  definition {
+    A peptide sequence in N to C direction (grammar v0.14.0).
+  }
+  +name: String {
+    definition { Optional peptide name. }
+  }
+  +direction: String {
+    definition { Sequence direction: N->C (default) or C->N. }
+  }
+  +N: String {
+    definition { Optional N-terminal cap fragment. }
+  }
+  +C: String {
+    definition { Optional C-terminal cap fragment. }
+  }
+  +residues: PeptideResidue[1..*] {
+    definition { Residues in sequence order. }
+  }
+
+  class PeptideResidue {
+    definition { One amino-acid residue. }
+    +code: String {
+      definition { Three-letter IUPAC residue symbol. }
+    }
+    +modification: String {
+      definition { Optional modification prefix or suffix. }
+    }
+  }
+}
