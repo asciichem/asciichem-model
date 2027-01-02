@@ -70,16 +70,16 @@ GEM
       rexml
     ostruct (0.6.3)
     paint (2.3.0)
-    parsanol (1.8.14.1)
+    parsanol (1.8.46.0)
       rb_sys (~> 0.9.39)
-    parsanol (1.8.14.1-aarch64-linux)
-    parsanol (1.8.14.1-aarch64-linux-musl)
-    parsanol (1.8.14.1-arm-linux)
-    parsanol (1.8.14.1-arm-linux-musl)
-    parsanol (1.8.14.1-arm64-darwin)
-    parsanol (1.8.14.1-x86_64-darwin)
-    parsanol (1.8.14.1-x86_64-linux)
-    parsanol (1.8.14.1-x86_64-linux-musl)
+    parsanol (1.8.46.0-aarch64-linux-gnu)
+    parsanol (1.8.46.0-aarch64-linux-musl)
+    parsanol (1.8.46.0-arm-linux-gnu)
+    parsanol (1.8.46.0-arm-linux-musl)
+    parsanol (1.8.46.0-arm64-darwin)
+    parsanol (1.8.46.0-x86_64-darwin)
+    parsanol (1.8.46.0-x86_64-linux-gnu)
+    parsanol (1.8.46.0-x86_64-linux-musl)
     rainbow (3.1.1)
     rake (13.4.2)
     rake-compiler-dock (1.12.0)
@@ -172,15 +172,15 @@ CHECKSUMS
   moxml (0.6.57) sha256=24dd1e8ef3849f058e8d73da060199bffb164bc5f96914038f8a0e2aaa689930
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   paint (2.3.0) sha256=327d623e4038619d5bd99ae5db07973859cd78400c7f0329eea283cef8e83be5
-  parsanol (1.8.14.1) sha256=011530d485f3b497da60298c05679acb9dcc0ea42da77b592c47bcdc8008aeb6
-  parsanol (1.8.14.1-aarch64-linux) sha256=c60c249baf7f3437e223d1ba84188ed9a8e13c73cc503ec9225a5165d8c85de7
-  parsanol (1.8.14.1-aarch64-linux-musl) sha256=10d8292fb3d4f5ea3285f3153da969fcbb1b612a6a0ec18e1db8fdd269d4beb6
-  parsanol (1.8.14.1-arm-linux) sha256=91b92a3c403a0a4e3ba36cd083f94222ec3aee99d596cb841f9535d083f59751
-  parsanol (1.8.14.1-arm-linux-musl) sha256=93f113d873dd77fffaa9828e9f908f2d9a0d98ff7e437f42c6e885856e15d83b
-  parsanol (1.8.14.1-arm64-darwin) sha256=f8c6ed03a5645802be6a2c83c45d4613b062caa83f46242f07dc8f760e7b6411
-  parsanol (1.8.14.1-x86_64-darwin) sha256=8d29d82a8345a50638898718c6de06915739926b4c2d2e83d0148b34845d5bec
-  parsanol (1.8.14.1-x86_64-linux) sha256=ba9d3d1fb3f72132df57b2013027839c6b73f5f345db881ed1ce4f991ed27533
-  parsanol (1.8.14.1-x86_64-linux-musl) sha256=7313aa4f91ef4f32f7145558aaa5b52c806f6280ad58c1fe46d040cc100ce0d7
+  parsanol (1.8.46.0) sha256=bb20864a81771f40d742e00760b5e82dd8c3edf753579e73ba97953aeda2342a
+  parsanol (1.8.46.0-aarch64-linux-gnu) sha256=379d6735ec7ac159293c5960089cc560235638480335bcc636404a7024568f74
+  parsanol (1.8.46.0-aarch64-linux-musl) sha256=d489c76e91b34b3d33f125fe5953fb2538ee8de7fc4dc22e1641f496e92bd336
+  parsanol (1.8.46.0-arm-linux-gnu) sha256=0f31c420c3d928ab36a60bdb23c4e61932d6942977aaa92d3e628a6a61162d29
+  parsanol (1.8.46.0-arm-linux-musl) sha256=6b793fb246f786d8cc0f317d2c50715cbe252d440d446ff394fd3b404c0eec42
+  parsanol (1.8.46.0-arm64-darwin) sha256=4b1838899a4c1d31c85a28817493c11f6db264fad07f7189dfc2ca491ca0e23b
+  parsanol (1.8.46.0-x86_64-darwin) sha256=e36bd2caf7ae5c2881b75c8c66a2f0b5906f065ac918ffc27379ddf3d1deb681
+  parsanol (1.8.46.0-x86_64-linux-gnu) sha256=6563c2ece51acce03d96e24e93389ed8827ab1f75702ea55b7cffaa1df1402c7
+  parsanol (1.8.46.0-x86_64-linux-musl) sha256=2ea09611f4befc875759946a5489aa718ce00a82ee340ccaaa98461cd06415da
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
   rake-compiler-dock (1.12.0) sha256=f13205c2738f3d2053afcd03491a9e4541b22a59a0bfc53fc8bc883bd8188023
